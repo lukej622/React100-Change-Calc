@@ -1,1 +1,113 @@
 /* Add your custom css here */
+
+body {
+  background-color: #0f1115;
+  color: #e6e6e6;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* title */
+.page-header {
+  border-bottom: 1px solid #2a2d34;
+}
+
+.page-header h1 {
+  color: #ffffff;
+}
+
+.lead {
+  color: #b5b5b5;
+}
+
+/* panel */
+.panel {
+  background-color: #1a1d23;
+  border: 1px solid #2a2d34;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+}
+
+.panel-heading {
+  background-color: #20232a !important;
+  border-bottom: 1px solid #2a2d34;
+}
+
+.panel-title {
+  color: #ffffff;
+}
+
+.panel-body {
+  background-color: #1a1d23;
+}
+
+/* inputs */
+.form-control {
+  background-color: #0f1115;
+  color: #e6e6e6;
+  border: 1px solid #2a2d34;
+}
+
+.form-control:focus {
+  background-color: #0f1115;
+  color: #ffffff;
+  border-color: #4c8bf5;
+  box-shadow: 0 0 0 1px rgba(76, 139, 245, 0.5);
+}
+
+label {
+  color: #cfcfcf;
+}
+
+/* button */
+.btn-primary {
+  background-color: #4c8bf5;
+  border-color: #4c8bf5;
+  color: #ffffff;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #3a76db;
+  border-color: #3a76db;
+}
+
+/* messaging */
+.alert-success {
+  background-color: #1f3d2b;
+  color: #b7f7c7;
+  border: 1px solid #2e6e45;
+}
+
+.alert-danger {
+  background-color: #3a1f1f;
+  color: #f7b7b7;
+  border: 1px solid #6e2e2e;
+}
+
+/* cards */
+.well {
+  background-color: #1a1d23;
+  border: 1px solid #2a2d34;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.02);
+}
+
+.well h4 {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.well p {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #4c8bf5;
+}
+
+/* spacing */
+.row {
+  margin-bottom: 15px;
+}
+
+/* button animation */
+button,
+input {
+  transition: all 0.15s ease-in-out;
+}
